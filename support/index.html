@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aerostat — Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #17223b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #d97706;
+        --border: rgba(15, 23, 42, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 20px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.92rem;
+    }
+    nav a, a { color: var(--accent); text-decoration: none; }
+    nav a:hover, a:hover { text-decoration: underline; }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+    h2 { margin-top: 28px; font-size: 1.15rem; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="../">&larr; Aerostat</a>
+      <div>
+        <a href="#en">English</a> &middot; <a href="#ru">Русский</a> &middot; <a href="../privacy/">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <section id="en">
+      <h1>Support</h1>
+      <p>Need help with Aerostat? Write to us at <a href="mailto:biobeauty.by@gmail.com?subject=Aerostat">biobeauty.by@gmail.com</a>.</p>
+
+      <h2>Common Questions</h2>
+      <ul>
+        <li><strong>Manage or cancel subscription:</strong> Open <a href="https://apps.apple.com/account/subscriptions">Apple Subscriptions</a> or go to iOS Settings &rarr; Apple Account &rarr; Subscriptions.</li>
+        <li><strong>Restore purchases:</strong> Open Aerostat &rarr; Settings &rarr; Restore Purchases.</li>
+        <li><strong>Reset local data:</strong> Open Aerostat &rarr; Settings &rarr; Full Reset.</li>
+      </ul>
+
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="../privacy/">Privacy Policy</a></li>
+        <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a></li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <section id="ru" lang="ru">
+      <h1>Поддержка</h1>
+      <p>Если нужна помощь по Aerostat, напишите нам: <a href="mailto:biobeauty.by@gmail.com?subject=Aerostat">biobeauty.by@gmail.com</a>.</p>
+
+      <h2>Частые вопросы</h2>
+      <ul>
+        <li><strong>Управление или отмена подписки:</strong> откройте <a href="https://apps.apple.com/account/subscriptions">подписки Apple</a> или Настройки iOS &rarr; Apple Account &rarr; Подписки.</li>
+        <li><strong>Восстановление покупок:</strong> в приложении перейдите в Настройки &rarr; Восстановить покупки.</li>
+        <li><strong>Сброс данных:</strong> в приложении перейдите в Настройки &rarr; Полный сброс.</li>
+      </ul>
+
+      <h2>Документы</h2>
+      <ul>
+        <li><a href="../privacy/#ru">Политика конфиденциальности</a></li>
+        <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Условия использования (Apple Standard EULA)</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
