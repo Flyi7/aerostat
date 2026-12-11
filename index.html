@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aerostat — Privacy &amp; Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f172a;
+      --card: #17223b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #d97706;
+        --border: rgba(15, 23, 42, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+    .subtitle { margin: 0 0 28px; color: var(--muted); }
+    .links { display: grid; gap: 12px; margin-bottom: 28px; }
+    a.card-link {
+      display: block;
+      padding: 16px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+    }
+    a.card-link:hover { border-color: var(--accent); }
+    a.card-link strong { display: block; font-size: 1.05rem; }
+    a.card-link span { color: var(--muted); font-size: 0.92rem; }
+    footer { color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--border); padding-top: 16px; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Aerostat</h1>
+    <p class="subtitle">The wind carries the balloon. Fire is for holding steady when the urge hits.</p>
+
+    <div class="links">
+      <a class="card-link" href="./privacy/">
+        <strong>Privacy Policy / Политика конфиденциальности</strong>
+        <span>How your data stays on your device. / Как данные остаются на вашем устройстве.</span>
+      </a>
+      <a class="card-link" href="./support/">
+        <strong>Support / Поддержка</strong>
+        <span>Contact us, manage subscriptions, or restore purchases.</span>
+      </a>
+    </div>
+
+    <footer>
+      Contact: <a href="mailto:biobeauty.by@gmail.com?subject=Aerostat">biobeauty.by@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
